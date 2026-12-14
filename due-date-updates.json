@@ -1,0 +1,151 @@
+{
+ "kind": "pp-due-date-updates",
+ "v": 1,
+ "checked": "2026-12-14T06:40:25+05:30",
+ "checkedBy": "Claude – scheduled check (Mon/Thu)",
+ "about": "Statutory due-date changes for Patni and Patni's Office Manager. Only dates notified by CBIC / GSTN, CBDT, MCA, the Maharashtra GST Department and EPFO / ESIC. No client data.",
+ "changes": [
+  {
+   "id": "cbdt-circ-07-2026-tar-ay2026-27",
+   "type": "ext",
+   "def": "tar",
+   "pk": "FY2025-26",
+   "was": "2026-09-30",
+   "to": "2026-10-21",
+   "authority": "CBDT",
+   "ref": "Circular No. 07/2026",
+   "issued": "2026-09-28",
+   "url": "https://incometaxindia.gov.in/documents/d/guest/circular-7-2026-pdf",
+   "note": "Tax audit report for AY 2026-27 (FY 2025-26)."
+  },
+  {
+   "id": "cbdt-circ-07-2026-itr-audit-ay2026-27",
+   "type": "ext",
+   "def": "itraud",
+   "pk": "FY2025-26",
+   "was": "2026-10-31",
+   "to": "2026-11-21",
+   "authority": "CBDT",
+   "ref": "Circular No. 07/2026",
+   "issued": "2026-09-28",
+   "url": "https://incometaxindia.gov.in/documents/d/guest/circular-7-2026-pdf",
+   "note": "Return of income for AY 2026-27 of assessees whose accounts are audited (Explanation 2 to s.139(1), S. No. 2)."
+  },
+  {
+   "id": "mca-gc-05-2026-aoc4-fy2025-26",
+   "type": "ext",
+   "def": "aoc4",
+   "pk": "FY2025-26",
+   "was": "2026-10-30",
+   "to": "2026-12-31",
+   "authority": "MCA",
+   "ref": "General Circular No. 05/2026",
+   "issued": "2026-10-24",
+   "url": "https://taxguru.in/?p=1094304",
+   "note": "AOC-4 and its variants for FY 2025-26 without additional fees up to this date. A fee relaxation – the time for holding the AGM is not extended."
+  },
+  {
+   "id": "mca-gc-05-2026-mgt7-fy2025-26",
+   "type": "ext",
+   "def": "mgt7",
+   "pk": "FY2025-26",
+   "was": "2026-11-29",
+   "to": "2027-01-31",
+   "authority": "MCA",
+   "ref": "General Circular No. 05/2026",
+   "issued": "2026-10-24",
+   "url": "https://taxguru.in/?p=1094304",
+   "note": "MGT-7 / MGT-7A for FY 2025-26 without additional fees up to this date. A fee relaxation – the time for holding the AGM is not extended."
+  },
+  {
+   "id": "cbic-nn-01-2026-ct-gstr3b-mar2026",
+   "type": "ext",
+   "def": "gstr3bm",
+   "pk": "M2026-03",
+   "was": "2026-04-20",
+   "to": "2026-04-21",
+   "authority": "CBIC",
+   "ref": "Notification No. 01/2026–Central Tax",
+   "issued": "2026-04-21",
+   "url": "https://navimumbai.icai.org/detail/59004.aspx",
+   "note": "GSTR-3B for March 2026, monthly filers."
+  },
+  {
+   "id": "mh-pt-rules-2026-ptrc-monthly-15th",
+   "type": "rule",
+   "def": "ptrcm",
+   "from": "2026-03-01",
+   "p": {
+    "day": 15,
+    "off": 0
+   },
+   "authority": "Maharashtra Finance Department",
+   "ref": "Notification No. व्यकार-2026/C.R.4/Taxation-3 – PT Rules 1975, rule 11(3) amended",
+   "issued": "2026-02-28",
+   "url": "https://www.mahagst.gov.in/en/profession-tax-and-allied-acts-notifications",
+   "note": "Monthly PTRC return and payment: the 15th of the month the return relates to (was the last day of that month). The GST Department's alert and Trade Circular 2T of 2026 give 15-Mar-2026 for the March 2026 monthly return. Some commentaries read it as the 15th of the following month; the tool uses the earlier date."
+  },
+  {
+   "id": "mh-pt-rules-2026-ptrc-annual-15mar",
+   "type": "rule",
+   "def": "ptrca",
+   "from": "2025-04-01",
+   "p": {
+    "dates": [
+     [
+      3,
+      15,
+      1
+     ]
+    ]
+   },
+   "authority": "Maharashtra Finance Department",
+   "ref": "Notification No. व्यकार-2026/C.R.4/Taxation-3 – PT Rules 1975, rule 11(3) amended",
+   "issued": "2026-02-28",
+   "url": "https://www.mahagst.gov.in/en/profession-tax-and-allied-acts-notifications",
+   "note": "Annual PTRC return: 15 March (was 31 March), from the return for FY 2025-26."
+  },
+  {
+   "id": "mh-pt-tc-2t-2026-march-returns",
+   "type": "info",
+   "title": "PTRC returns for March 2026 and annual returns for FY 2025-26: no late fee if filed by 30-Apr-2026, where the tax was paid by 15-Mar-2026",
+   "authority": "Maharashtra GST Department",
+   "ref": "Trade Circular No. 2T of 2026",
+   "issued": "2026-04-17",
+   "url": "https://www.mahagst.gov.in/public/uploads/notifications/1776441115Trade%20Circular%202T%20of%202026%20dtd.17.04.2026%20regarding%20exemption%20from%20payment%20of%20late%20fee%20u.s.6%283%29%20of%20the%20PT%20Act%20for%20filing%20of%20returns%20of%20March-2026.pdf"
+  },
+  {
+   "id": "mh-ptec-date-to-confirm-2026",
+   "type": "info",
+   "title": "PTEC annual payment date: the tool keeps 30 June – confirm it",
+   "authority": "Maharashtra GST Department",
+   "ref": "PT Act / Rules – check the current text",
+   "url": "https://www.mahagst.gov.in/en/profession-tax-and-allied-acts-notifications",
+   "note": "After the February 2026 amendment some commentaries give 15 June or 31 March for PTEC. If the office confirms a change, use Change on the PTEC rule in Due-date settings."
+  },
+  {
+   "id": "gstr9-fy2025-26-not-extended-2026-12-13",
+   "type": "info",
+   "title": "GSTR-9 / 9C for FY 2025-26: due 31-Dec-2026 – no extension notified as of 13-Dec-2026",
+   "authority": "CBIC"
+  },
+  {
+   "id": "mca-gc-06-2026-cra4",
+   "type": "info",
+   "title": "CRA-4 (cost audit report) for FY 2025-26: no additional fees up to 31-Dec-2026",
+   "authority": "MCA",
+   "ref": "General Circular No. 06/2026",
+   "issued": "2026-10-27"
+  },
+  {
+   "id": "epfo-circ-e704368-ecr-sep2026-pf-only",
+   "type": "info",
+   "title": "PF (EPFO) ECR and contributions for wage month September 2026: due date extended from 15-Oct-2026 to 31-Oct-2026 – PF only, ESIC unchanged (15-Oct-2026)",
+   "authority": "EPFO",
+   "ref": "EPFO Circular No. Compliance/AnnAcPlan/2022-23/RationalizationofECR-Part(1)/e-704368",
+   "issued": "2026-10-13",
+   "url": "https://www.corplawupdates.in/updates/epfo-september-2026-ecr-deadline-extended-31-october-2026",
+   "note": "Given as info, not applied: the tool's PF & ESIC item (pfesi) is one date and the extension covers PF accounts only, so moving it would also move ESIC. Follows the ₹25,000 EPF wage ceiling from 17-Sep-2026. October 2026 onwards: 15th of the next month as usual."
+  }
+ ]
+}
