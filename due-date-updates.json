@@ -1,7 +1,7 @@
 {
  "kind": "pp-due-date-updates",
  "v": 1,
- "checked": "2026-12-14T06:40:25+05:30",
+ "checked": "2026-12-14T11:06:44+05:30",
  "checkedBy": "Claude – scheduled check (Mon/Thu)",
  "about": "Statutory due-date changes for Patni and Patni's Office Manager. Only dates notified by CBIC / GSTN, CBDT, MCA, the Maharashtra GST Department and EPFO / ESIC. No client data.",
  "changes": [
@@ -146,6 +146,36 @@
    "issued": "2026-10-13",
    "url": "https://www.corplawupdates.in/updates/epfo-september-2026-ecr-deadline-extended-31-october-2026",
    "note": "Given as info, not applied: the tool's PF & ESIC item (pfesi) is one date and the extension covers PF accounts only, so moving it would also move ESIC. Follows the ₹25,000 EPF wage ceiling from 17-Sep-2026. October 2026 onwards: 15th of the next month as usual."
+  },
+  {
+   "id": "mca-gsr-943e-2025-dir3-kyc-triennial",
+   "type": "info",
+   "title": "DIR-3 KYC: from 31-Mar-2026 filed once every three financial years, by 30 June (was every year by 30 September) – next due 30-Jun-2028 for directors whose KYC is complete",
+   "authority": "MCA",
+   "ref": "Notification G.S.R. 943(E) – Companies (Appointment and Qualification of Directors) Amendment Rules, 2025 (rule 12A substituted)",
+   "issued": "2025-12-31",
+   "url": "https://www.icai.org/post/clcgc-director-kyc-compliance-02012026",
+   "note": "Given as info, not applied: the tool's DIR-3 KYC item (dir3) is a yearly 30-Sep date and cannot express a three-year cycle. Effective 31-Mar-2026; the 30-Jun-2028 date is as given by ICAI's update on the amendment. If the office agrees, change or switch off the DIR-3 KYC rule in Due-date settings."
+  },
+  {
+   "id": "fa-2026-s139-5-revised-itr-ay2026-27",
+   "type": "info",
+   "title": "Revised ITR for AY 2026-27 (FY 2025-26): can be filed up to 31-Mar-2027, with a fee u/s 234-I if filed after 31-Dec-2026 – belated returns still due 31-Dec-2026",
+   "authority": "Parliament (Income-tax)",
+   "ref": "Finance Act, 2026 – s.139(5) substituted and s.234-I inserted, w.e.f. 1-Mar-2026",
+   "issued": "2026-03-30",
+   "url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1",
+   "note": "Revised return: before the end of the assessment year or completion of assessment, whichever is earlier. Fee u/s 234-I for revisions filed 1-Jan to 31-Mar-2027: Rs 1,000 if total income is up to Rs 5 lakh, Rs 5,000 otherwise. Given as info, not applied: the tool's belated/revised item (itrbel) is one date, and the belated-return date (s.139(4)) stays 31-Dec-2026."
+  },
+  {
+   "id": "esic-new-amnesty-2025-extended-31dec2026",
+   "type": "info",
+   "title": "ESIC New Amnesty Scheme 2025 (settling ESI court cases filed up to 31-Mar-2025): extended to 31-Dec-2026 (was 30-Sep-2026)",
+   "authority": "ESIC",
+   "ref": "PIB press release, Ministry of Labour & Employment – ESIC extends the New Amnesty Scheme 2025",
+   "issued": "2026-10-29",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2329854&reg=48&lang=2",
+   "note": "No change to the monthly ESIC contribution due date (15th of the next month)."
   }
  ]
 }
