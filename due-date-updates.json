@@ -1,7 +1,7 @@
 {
  "kind": "pp-due-date-updates",
  "v": 1,
- "checked": "2026-12-14T11:06:44+05:30",
+ "checked": "2026-12-17T06:42:59+05:30",
  "checkedBy": "Claude – scheduled check (Mon/Thu)",
  "about": "Statutory due-date changes for Patni and Patni's Office Manager. Only dates notified by CBIC / GSTN, CBDT, MCA, the Maharashtra GST Department and EPFO / ESIC. No client data.",
  "changes": [
@@ -176,6 +176,16 @@
    "issued": "2026-10-29",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2329854&reg=48&lang=2",
    "note": "No change to the monthly ESIC contribution due date (15th of the next month)."
+  },
+  {
+   "id": "epfo-vishwas-2026-closes-28dec2026",
+   "type": "info",
+   "title": "EPFO VISHWAS 2026 (settling PF damages for delayed contributions made before 14-Jun-2024 at reduced rates): closes 28-Dec-2026 – EPFO says it will not be extended",
+   "authority": "EPFO",
+   "ref": "G.S.R. 525(E) dated 29-Jun-2026 (EPF Scheme, 2026); PIB press release, Ministry of Labour & Employment, 03-Sep-2026",
+   "issued": "2026-09-03",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2306438&reg=48&lang=2",
+   "note": "Reduced damages: 0.25% a month for delays up to 2 months, 0.50% for 2–4 months, 1% beyond 4 months (normal damages up to 37% a year). Statutory interest must be paid in full first; filed through the VISHWAS module on the EPFO employer portal. No change to the monthly PF due date."
   }
  ]
 }
