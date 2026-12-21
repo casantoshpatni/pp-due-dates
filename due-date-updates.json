@@ -1,7 +1,7 @@
 {
  "kind": "pp-due-date-updates",
  "v": 1,
- "checked": "2026-12-17T06:42:59+05:30",
+ "checked": "2026-12-21T06:47:04+05:30",
  "checkedBy": "Claude – scheduled check (Mon/Thu)",
  "about": "Statutory due-date changes for Patni and Patni's Office Manager. Only dates notified by CBIC / GSTN, CBDT, MCA, the Maharashtra GST Department and EPFO / ESIC. No client data.",
  "changes": [
@@ -186,6 +186,16 @@
    "issued": "2026-09-03",
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2306438&reg=48&lang=2",
    "note": "Reduced damages: 0.25% a month for delays up to 2 months, 0.50% for 2–4 months, 1% beyond 4 months (normal damages up to 37% a year). Statutory interest must be paid in full first; filed through the VISHWAS module on the EPFO employer portal. No change to the monthly PF due date."
+  },
+  {
+   "id": "cbdt-nn-114-2026-fast-ds-closes-31dec2026",
+   "type": "info",
+   "title": "FAST-DS 2026 (Foreign Assets of Small Taxpayers Disclosure Scheme): last date for declarations 31-Dec-2026 – no extension announced",
+   "authority": "CBDT",
+   "ref": "Notification No. 114/2026 (G.S.R. 732(E)) – FAST-DS Rules, 2026, rule 2(4); Finance Act, 2026, ss. 130–144",
+   "issued": "2026-08-14",
+   "url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-114-2026-pdf",
+   "note": "One-time window (open from 16-Aug-2026) to declare undisclosed foreign assets / foreign income. Declaration in Form 1 on the e-filing portal; tax is paid within the time set in the order that follows (rule 7). No change to any return due date."
   }
  ]
 }
