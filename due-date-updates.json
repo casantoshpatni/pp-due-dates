@@ -1,7 +1,7 @@
 {
  "kind": "pp-due-date-updates",
  "v": 1,
- "checked": "2026-12-24T06:47:29+05:30",
+ "checked": "2026-12-28T06:56:31+05:30",
  "checkedBy": "Claude – scheduled check (Mon/Thu)",
  "about": "Statutory due-date changes for Patni and Patni's Office Manager. Only dates notified by CBIC / GSTN, CBDT, MCA, the Maharashtra GST Department and EPFO / ESIC. No client data.",
  "changes": [
@@ -196,6 +196,36 @@
    "issued": "2026-08-14",
    "url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-114-2026-pdf",
    "note": "One-time window (open from 16-Aug-2026) to declare undisclosed foreign assets / foreign income. Declaration in Form 1 on the e-filing portal; tax is paid within the time set in the order that follows (rule 7). No change to any return due date."
+  },
+  {
+   "id": "cbic-nn-12-2024-ct-gstr4-30jun-from-fy2024-25",
+   "type": "rule",
+   "def": "gstr4",
+   "from": "2024-04-01",
+   "p": {
+    "dates": [
+     [
+      6,
+      30,
+      1
+     ]
+    ]
+   },
+   "authority": "CBIC",
+   "ref": "Notification No. 12/2024–Central Tax (proviso to rule 62(1), CGST Rules); Notification No. 05/2026–Central Tax (rule 62(5))",
+   "issued": "2024-07-10",
+   "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter8/rule62_v1.00.html",
+   "note": "GSTR-4 (composition annual return): 30 June after the financial year (was 30 April), from the return for FY 2024-25 – next due 30-Jun-2027 for FY 2026-27. Notification No. 05/2026–Central Tax dated 26-Oct-2026 (w.e.f. 1-Nov-2026) also moved the GSTR-4 date for those who withdraw from composition to 30 June (rule 62(5))."
+  },
+  {
+   "id": "epfo-circ-2093-vishwas-2026-extended-28jun2027",
+   "type": "info",
+   "title": "EPFO VISHWAS 2026 (settling PF damages at reduced rates): extended to 28-Jun-2027 (was 28-Dec-2026)",
+   "authority": "EPFO",
+   "ref": "EPFO Head Office Circular No. Compliance/Vishwas 2026/E-954704/2093 dated 23-Dec-2026 (Para B(3) of the scheme)",
+   "issued": "2026-12-23",
+   "url": "https://www.scconline.com/blog/post/2026/12/25/epfo-vishwas-scheme-2026-extension-june-2027/",
+   "note": "Corrects the earlier entry epfo-vishwas-2026-closes-28dec2026, which said it would not be extended. The Amnesty Scheme, 2026 for exempted PF trusts is also extended to 28-Jun-2027 (Ministry of Labour & Employment PIB release, 24-Dec-2026). No change to the monthly PF due date."
   }
  ]
 }
