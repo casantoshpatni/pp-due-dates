@@ -1,7 +1,7 @@
 {
  "kind": "pp-due-date-updates",
  "v": 1,
- "checked": "2026-12-28T06:56:31+05:30",
+ "checked": "2026-12-31T06:42:53+05:30",
  "checkedBy": "Claude – scheduled check (Mon/Thu)",
  "about": "Statutory due-date changes for Patni and Patni's Office Manager. Only dates notified by CBIC / GSTN, CBDT, MCA, the Maharashtra GST Department and EPFO / ESIC. No client data.",
  "changes": [
@@ -226,6 +226,29 @@
    "issued": "2026-12-23",
    "url": "https://www.scconline.com/blog/post/2026/12/25/epfo-vishwas-scheme-2026-extension-june-2027/",
    "note": "Corrects the earlier entry epfo-vishwas-2026-closes-28dec2026, which said it would not be extended. The Amnesty Scheme, 2026 for exempted PF trusts is also extended to 28-Jun-2027 (Ministry of Labour & Employment PIB release, 24-Dec-2026). No change to the monthly PF due date."
+  },
+  {
+   "id": "mca-gc-07-2026-aoc4-fy2025-26-31jan2027",
+   "type": "ext",
+   "def": "aoc4",
+   "pk": "FY2025-26",
+   "was": "2026-10-30",
+   "to": "2027-01-31",
+   "authority": "MCA",
+   "ref": "General Circular No. 07/2026 (File No. Policy-17/111/2022-CL-V-MCA)",
+   "issued": "2026-12-30",
+   "url": "https://ibclaw.in/mca-extends-aoc-4-filing-deadline-for-fy-2025-26-to-31-01-2027-without-additional-fees-mca-general-circular-no-07-2026-dated-30-12-2026/",
+   "note": "AOC-4, AOC-4 (CFS), AOC-4 (XBRL), AOC-4 NBFC (Ind AS) and AOC-4 CFS NBFC (Ind AS) for FY 2025-26 without additional fees up to 31-Jan-2027. Supersedes the 31-Dec-2026 date in mca-gc-05-2026-aoc4-fy2025-26; other conditions of General Circular 05/2026 unchanged. A fee relaxation – the time for holding the AGM is not extended. MGT-7 / MGT-7A stay at 31-Jan-2027 (General Circular 05/2026); CRA-4 is not covered."
+  },
+  {
+   "id": "itd-x-2026-12-30-fast-ds-extended-31jan2027",
+   "type": "info",
+   "title": "FAST-DS 2026 (foreign assets disclosure): last date for declarations in Form 1 extended to 31-Jan-2027 (was 31-Dec-2026) – formal notification awaited",
+   "authority": "CBDT",
+   "ref": "Income Tax Department announcement on X (@IncomeTaxIndia), 30-Dec-2026 – \"Formal notification will follow\"; rule 2(4), FAST-DS Rules, 2026 (Notification No. 114/2026)",
+   "issued": "2026-12-30",
+   "url": "https://www.businesstoday.in/personal-finance/news/story/missed-declaring-foreign-assets-in-your-itr-centre-extends-fast-ds-deadline-till-jan-31-576503-2026-12-30",
+   "note": "Updates the earlier entry cbdt-nn-114-2026-fast-ds-closes-31dec2026, which said no extension had been announced. Announced only – until the notification amending rule 2(4) is issued, the notified date stays 31-Dec-2026. No change to any return due date."
   }
  ]
 }
